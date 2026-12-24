@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá! Eu sou José Vitor 👋
 
-<!--
-**vitoorodrigues8-beep/vitoorodrigues8-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Licenciatura em Ciência da Computação na UFPB.
 
-Here are some ideas to get you started:
+💻 Tenho interesse nas áreas de:
+- Suporte Técnico e Help Desk
+- Redes de Computadores
+- Infraestrutura de TI
+- Tecnologia Educacional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Conhecimentos
+- Python
+- Java (em aprendizado)
+- Windows
+- Microsoft Office
+- Fundamentos de Redes de Computadores
+
+### 📚 Atualmente estudando
+- Python
+- Java
+- Redes de Computadores
+- Infraestrutura de TI
+
+### 🎯 Objetivo
+Conquistar minha primeira oportunidade na área de Tecnologia da Informação e continuar desenvolvendo minhas habilidades.
+
+📍 Condado – PE
+
